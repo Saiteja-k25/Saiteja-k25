@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <h1 align="center">< Kurapati Saiteja.Dev /></h1>
-<h3 align="center">🚀 Full Stack Developer | 🎨 UI Enthusiast | 🤖 Exploring Generative AI</h3>
+<h3 align="center">🚀 Full Stack Developer | Design | 🤖 Exploring Generative AI</h3>
 
 <p align="center">
 I am a self-taught Full-stack web developer. 
