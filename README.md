@@ -91,6 +91,6 @@ Turning ideas into interfaces.
 ---
 
 ## 🌐 Connect With Me
--  LinkedIn: https://www.linkedin.com/in/kurapati-saiteja-06343724b/
+-  LinkedIn: https://www.linkedin.com/in/kurapati-sai-teja-06343724b/
 -  GitHub: https://github.com/Saiteja-k25
 -  Mail: kurapatisaitejas@gmail.com
